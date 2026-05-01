@@ -1,0 +1,9 @@
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\obj\Debug\HockeyGame.csproj.AssemblyReference.cache
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\obj\Debug\HockeyGame.Properties.Resources.resources
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\obj\Debug\HockeyGame.csproj.GenerateResource.cache
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\obj\Debug\HockeyGame.csproj.CoreCompileInputs.cache
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\bin\Debug\HockeyGame.exe.config
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\bin\Debug\HockeyGame.exe
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\bin\Debug\HockeyGame.pdb
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\obj\Debug\HockeyGame.exe
+C:\Users\youta\source\repos\game\HockeyGame\HockeyGame\obj\Debug\HockeyGame.pdb
